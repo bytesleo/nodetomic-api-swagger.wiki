@@ -37,7 +37,7 @@ let session = await r.verify(token, true);
 
 Role Comparison, see <a href="https://github.com/kevoj/role-calc" >role-calc</a>
 
-```javascrip
+```javascript
 
 // Verify Roles
 has(requiredRoles, _user.roles)
