@@ -7,6 +7,8 @@ Initialization of the library in:
 
 When you log in correctly the information arrives here: **/src/auth/services/session.js**
 
+### Custom data in redis and the token
+
 ```javascript
 
 // Create session in redis-jwt
