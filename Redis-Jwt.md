@@ -5,9 +5,7 @@ Initialization of the library in:
 
 ### session
 
-When you log in correctly the information arrives here:
-
-**/src/auth/services/session.js**
+When you log in correctly the information arrives here: **/src/auth/services/session.js**
 
 ```javascript
 
