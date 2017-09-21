@@ -1,10 +1,13 @@
 The middleware is in: **/src/auth/services/mw.js**
 
+**x-security-scopes**:
+
 Obtain the required roles from a <a href="https://github.com/kevoj/nodetomic-api-swagger/wiki/Routers">Router</a>   
 
 ```javascript
 
 let requiredRoles = req.swagger.operation["x-security-scopes"];
+// -> ['admin','user']
 
 ```
 
