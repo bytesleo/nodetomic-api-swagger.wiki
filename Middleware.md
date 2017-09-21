@@ -1,6 +1,7 @@
 The middleware is in: **/src/auth/services/mw.js**
 
 ### Params
+
 * **req:** request
 * **authOrSecDef:** authOrSecDef
 * **token:** Token from header Authorization
