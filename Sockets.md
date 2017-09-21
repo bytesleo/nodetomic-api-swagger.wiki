@@ -1,6 +1,8 @@
 ### Socket
 
-src/api/**sockets**/hello.js
+Create a file with .js extension in the **api/sockets** folder
+
+**src/api/sockets/hello.js**
 
 ```javascript
 
@@ -32,7 +34,7 @@ export function emit(event, data) {
 
 ### Controller + Socket
 
-src/api/**controllers**/hello.js
+**src/api/controllers/hello.js**
 
 ```javascript
 
