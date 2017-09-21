@@ -1,5 +1,5 @@
 ### Swagger (Router)
-Create a file with .yaml extension in the **api/swagger** folder
+Create a file with .yaml extension in the <a href="https://github.com/kevoj/nodetomic-api-swagger/tree/develop/src/api/swagger">/src/api/swagger</a> folder
 
 **src/api/swagger/hello.yaml**
 ```yaml
