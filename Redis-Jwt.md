@@ -6,16 +6,17 @@ Initialization of the library in:
 ### session
 
 When you log in correctly the information arrives here:
+
 **/src/auth/services/session.js**
 
 ```javascript
 
- // Create session in redis-jwt
-    const token = await r.sign(user._id.toString(), {
-      ttl,
-      dataSession: { headers: res.req.headers }, // save data in REDIS (Private)
-      //dataToken: {}, // save data in Token (Public)
-    });
+// Create session in redis-jwt
+ const token = await r.sign(user._id.toString(), {
+ ttl,
+ dataSession: { obj }, // save data in REDIS (Private)
+ dataToken: { obj }, // save data in Token (Public)
+});
 
 
 ```
