@@ -1,6 +1,6 @@
 ### Socket
 
-Create a file with .js extension in the **api/sockets** folder
+Create a file with .js extension in the <a href="https://github.com/kevoj/nodetomic-api-swagger/tree/develop/src/api/sockets">/src/api/sockets</a> folder
 
 **src/api/sockets/hello.js**
 
