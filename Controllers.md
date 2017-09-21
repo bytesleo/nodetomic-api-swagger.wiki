@@ -1,6 +1,6 @@
 ### Controller
 
-Create a file with .js extension in the **api/controllers** folder
+Create a file with .js extension in the <a href="https://github.com/kevoj/nodetomic-api-swagger/tree/develop/src/api/controllers">/src/api/controllers</a> folder
 
 **src/api/controllers/hello.js**
 
