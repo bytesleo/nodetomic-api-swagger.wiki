@@ -1,5 +1,11 @@
 The middleware is in: **/src/auth/services/mw.js**
 
+**Params:**
+* **req:** request
+* **authOrSecDef:** authOrSecDef
+* **token:** Token from header Authorization
+* **cb:** callback
+
 **x-security-scopes**:
 
 Obtain the required roles from a <a href="https://github.com/kevoj/nodetomic-api-swagger/wiki/Routers">Router</a>   
