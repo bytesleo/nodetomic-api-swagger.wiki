@@ -1,4 +1,4 @@
-The middleware is in: **/src/auth/services/mw.js**
+The middleware is in: <a href="https://github.com/kevoj/nodetomic-api-swagger/blob/develop/src/auth/services/mw.js" >/src/auth/services/mw.js</a>
 
 ### Params
 
