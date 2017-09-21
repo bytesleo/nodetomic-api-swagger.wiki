@@ -1,1 +1,12 @@
 The middleware is in: **/src/auth/services/mw.js**
+
+Example of extracting token and redis information:
+
+```javascript
+
+let session = await r.verify(token); // decode token, this includes the dataToken
+
+let session = await r.verify(token, true); //decode token,this includes the dataSession stored in redis
+
+
+```
