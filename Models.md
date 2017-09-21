@@ -1,6 +1,6 @@
 ### Model
 
-src/api/**models**/hello.js
+src/api/**models/hello.js**
 
 ```javascript
 
