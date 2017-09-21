@@ -23,3 +23,5 @@ const HelloSchema = new Schema({
 export default mongoose.model('Hello', HelloSchema);
 
 ```
+
+More info: http://mongoosejs.com/docs/schematypes.html
