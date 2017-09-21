@@ -2,7 +2,7 @@
 
 Create a file with .yaml extension in the **api/swagger** folder
 
-src/api/swagger/hello.yaml
+**example:** src/api/swagger/hello.yaml
 
 ```yaml
 
