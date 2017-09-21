@@ -2,7 +2,7 @@
 
 When you log in correctly the information arrives here: **/src/auth/services/session.js**
 
-**Example:**
+**Points of interest:**
 
 ```javascript
 
