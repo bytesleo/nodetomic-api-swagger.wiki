@@ -1,6 +1,8 @@
 ### Controller
 
-src/api/**controllers/hello.js**
+Create a file with .js extension in the **api/controllers** folder
+
+**src/api/controllers/hello.js**
 
 ```javascript
 
@@ -15,3 +17,5 @@ export function list(req, res) {
 }
 
 ```
+
+More info <a href="https://github.com/kevoj/express-easy-helper">express-easy-helper</a>
