@@ -1,14 +1,25 @@
-### Session
-
 When you log in correctly the information arrives here: <a href="https://github.com/kevoj/nodetomic-api-swagger/blob/develop/src/auth/services/session.js" >/src/auth/services/session.js</a>
+
+### Params
+
+* **err:** errors
+* **user:** user from data base
+* **res:** response
 
 ### Points of interest
 
-#### x-security-scopes
+#### Calculate ttl by user roles
 
 ```javascript
 
-// Create session in redis-jwt
+let ttl = calc(time(config.roles, user.roles), 'max');
+
+```
+
+#### Create session in redis-jwt
+
+```javascript
+
  const token = await r.sign("507f191e810c19729de860ea", { // id user
    ttl: '15 minutes',// examples: 50 seconds, 10 minutes, 5 hours, 3 days
    dataSession: { obj }, // save data in REDIS (Private)
