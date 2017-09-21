@@ -12,3 +12,5 @@ let session = await r.verify(token, true);
 
 
 ```
+
+More info: <a href="https://github.com/kevoj/redis-jwt">redis-jwt</a>
