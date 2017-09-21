@@ -7,7 +7,7 @@ Example of extracting token and redis information:
 // decode token, this includes the dataToken
 let session = await r.verify(token);
 
-// decode token, this includes the dataSession stored in redis
+// decode token, this includes the dataToken and dataSession stored in redis
 let session = await r.verify(token, true); 
 
 
