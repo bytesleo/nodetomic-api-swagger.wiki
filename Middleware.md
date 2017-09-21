@@ -8,7 +8,7 @@ The middleware is in: **/src/auth/services/mw.js**
 
 ### Points of interest
 
-**x-security-scopes**:
+## x-security-scopes
 
 Obtain the required roles from a <a href="https://github.com/kevoj/nodetomic-api-swagger/wiki/Routers">Router</a>   
 
@@ -19,9 +19,9 @@ let requiredRoles = req.swagger.operation["x-security-scopes"];
 
 ```
 
-**verify**:
+## Verify Token
 
-Example of extracting token and redis information:
+Example of extracting token , see <a href="https://github.com/kevoj/redis-jwt">redis-jwt</a> information:
 
 ```javascript
 
@@ -31,7 +31,16 @@ let session = await r.verify(token);
 // decode token, this includes the dataToken and dataSession stored in redis
 let session = await r.verify(token, true); 
 
+```
+
+## Verify Roles
+
+Role Comparison, see <a href="https://github.com/kevoj/role-calc" >role-calc</a>
+
+```javascrip
+
+// Verify Roles
+has(requiredRoles, _user.roles)
 
 ```
 
-More info: <a href="https://github.com/kevoj/redis-jwt">redis-jwt</a>
