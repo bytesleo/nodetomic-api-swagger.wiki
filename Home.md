@@ -2,5 +2,5 @@
 Welcome to the nodetomic-api-swagger wiki!
 </p>
 <p align="center">
-<img src="https://i.imgur.com/CJ0CkXw.png" width="100" />
+<img src="https://image.flaticon.com/icons/svg/134/134944.svg" width="200" />
 </p>
