@@ -53,7 +53,7 @@ Create a file with .yaml extension in the **api/swagger** folder
 #### Options
 
 * **/api/hello:** url example http://localhost:3000/api/hello
-* **x-swagger-router-controller:** name <a href="https://github.com/kevoj/nodetomic-api-swagger/wiki/Controllers">controller</a> in src/api/controllers/**hello.js**
+* **x-swagger-router-controller:** <a href="https://github.com/kevoj/nodetomic-api-swagger/wiki/Controllers">controller name</a> in src/api/controllers/**hello.js**
 * **get:** REST operations (get, post, put, delete, patch)
 * **operationId** name method from src/api/controllers/**hello.js**
 * **security:** middleware
