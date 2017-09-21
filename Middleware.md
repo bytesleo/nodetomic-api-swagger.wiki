@@ -8,7 +8,7 @@ The middleware is in: **/src/auth/services/mw.js**
 
 ### Points of interest
 
-* **x-security-scopes**:
+**x-security-scopes**:
 
 Obtain the required roles from a <a href="https://github.com/kevoj/nodetomic-api-swagger/wiki/Routers">Router</a>   
 
@@ -19,6 +19,7 @@ let requiredRoles = req.swagger.operation["x-security-scopes"];
 
 ```
 
+**verify**:
 
 Example of extracting token and redis information:
 
