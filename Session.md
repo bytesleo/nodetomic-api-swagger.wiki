@@ -16,6 +16,8 @@ let ttl = calc(time(config.roles, user.roles), 'max');
 
 ```
 
+More info: <a href="https://github.com/kevoj/role-calc">role-calc</a>
+
 #### Create session in redis-jwt
 
 ```javascript
