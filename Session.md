@@ -20,7 +20,7 @@ let ttl = calc(time(config.roles, user.roles), 'max');
 
 ```javascript
 
- const token = await r.sign("507f191e810c19729de860ea", { // id user
+ const token = await r.sign(user._id.toString(), { // id user
    ttl: '15 minutes',// examples: 50 seconds, 10 minutes, 5 hours, 3 days
    dataSession: { obj }, // save data in REDIS (Private)
    dataToken: { obj }, // save data in Token (Public)
