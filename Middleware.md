@@ -1,6 +1,6 @@
 The middleware is in: **/src/auth/services/mw.js**
 
-Obtain the required roles from a router <a href="https://github.com/kevoj/nodetomic-api-swagger/wiki/Routers">View Routers</a>   
+Obtain the required roles from a <a href="https://github.com/kevoj/nodetomic-api-swagger/wiki/Routers">Router</a>   
 
 ```javascript
 
