@@ -18,6 +18,6 @@ When you log in correctly the information arrives here: **/src/auth/services/ses
  dataToken: { obj }, // save data in Token (Public)
 });
 
-
 ```
+More info: <a href="https://github.com/kevoj/redis-jwt">redis-jwt</a>
 
