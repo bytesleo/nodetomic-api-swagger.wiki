@@ -12,8 +12,8 @@ When you log in correctly the information arrives here: **/src/auth/services/ses
 ```javascript
 
 // Create session in redis-jwt
- const token = await r.sign(user._id.toString(), {
- ttl,
+ const token = await r.sign("507f191e810c19729de860ea", {
+ ttl: '15 minutes',// examples: 50 seconds, 10 minutes, 5 hours, 3 days, 1 year ...
  dataSession: { obj }, // save data in REDIS (Private)
  dataToken: { obj }, // save data in Token (Public)
 });
