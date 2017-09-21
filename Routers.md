@@ -1,9 +1,6 @@
-Create a file with .yaml extension in the **api/swagger** folder
-
 ### Swagger (Router)
-
+Create a file with .yaml extension in the **api/swagger** folder
 **example:** src/api/swagger/hello.yaml
-
 ```yaml
 
 /api/hello:
@@ -25,9 +22,8 @@ Create a file with .yaml extension in the **api/swagger** folder
 ```
 
 ### Swagger (Router + middleware)
-
+Create a file with .yaml extension in the **api/swagger** folder
 **example:** src/api/swagger/hello.yaml
-
 ```yaml
 
 /api/hello:
