@@ -1,9 +1,9 @@
-### lib
+### Lib
 
 Initialization of the library in:
 **/src/lib/redis-jwt/index.js**
 
-### session
+### Session
 
 When you log in correctly the information arrives here: **/src/auth/services/session.js**
 
