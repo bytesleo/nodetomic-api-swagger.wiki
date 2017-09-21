@@ -1,6 +1,8 @@
 ### Model
 
-src/api/**models/hello.js**
+Create a file with .js extension in the **api/models** folder
+
+**src/api/models/hello.js**
 
 ```javascript
 
