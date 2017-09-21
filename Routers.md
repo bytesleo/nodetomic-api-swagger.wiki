@@ -49,3 +49,9 @@ src/api/**swagger/hello.yaml**
         description: Error
 
 ```
+
+#### Options
+
+* **/api/hello:** url example http://localhost:3000/api/hello
+ * **get:** REST operations (get, post, put, delete, patch)
+
