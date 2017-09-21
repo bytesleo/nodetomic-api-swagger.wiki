@@ -53,5 +53,12 @@ src/api/**swagger/hello.yaml**
 #### Options
 
 * **/api/hello:** url example http://localhost:3000/api/hello
- * **get:** REST operations (get, post, put, delete, patch)
-
+* **x-swagger-router-controller:** name controller in src/api/controllers/**hello.js**
+* **get:** REST operations (get, post, put, delete, patch)
+* **operationId** name method from src/api/controllers/**hello.js**
+* **security:** middleware
+* **x-security-scopes:** roles required
+* **tags:** tag for docs to swaggger
+* **summary:** summary for docs to swagger
+* **description:** description for docs to swagger
+* **responses** states of possible responses
