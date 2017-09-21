@@ -1,6 +1,6 @@
 ### Model
 
-Create a file with .js extension in the **api/models** folder
+Create a file with .js extension in the <a href="https://github.com/kevoj/nodetomic-api-swagger/tree/develop/src/api/models">/src/api/models</a> folder
 
 **src/api/models/hello.js**
 
