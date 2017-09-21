@@ -1,5 +1,5 @@
 <p align="center">
-Welcome to the nodetomic-api-swagger wiki!
+<b>Welcome to the nodetomic-api-swagger wiki!</b>
 </p>
 
 <p align="center">
