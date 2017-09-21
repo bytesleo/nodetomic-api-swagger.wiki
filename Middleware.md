@@ -22,7 +22,7 @@ let requiredRoles = req.swagger.operation["x-security-scopes"];
 
 #### Verify Token
 
-Example of extracting token , see <a href="https://github.com/kevoj/redis-jwt">redis-jwt</a>
+Example of extracting token , see <a href="https://github.com/kevoj/nodetomic-api-swagger/wiki/Session">session</a>
 
 ```javascript
 
