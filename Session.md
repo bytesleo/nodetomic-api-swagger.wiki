@@ -1,8 +1,10 @@
 ### Session
 
-When you log in correctly the information arrives here: **/src/auth/services/session.js**
+When you log in correctly the information arrives here: <a href="https://github.com/kevoj/nodetomic-api-swagger/blob/develop/src/auth/services/session.js" >/src/auth/services/session.js</a>
 
-**Points of interest:**
+### Points of interest
+
+#### x-security-scopes
 
 ```javascript
 
