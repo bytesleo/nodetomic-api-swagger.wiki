@@ -6,7 +6,7 @@ When you log in correctly the information arrives here: <a href="https://github.
 * **user:** user from data base
 * **res:** response
 
-### Points of interest
+### Lines of interest
 
 #### Calculate ttl by user roles
 
