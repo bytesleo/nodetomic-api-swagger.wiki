@@ -7,7 +7,7 @@ The middleware is in: <a href="https://github.com/kevoj/nodetomic-api-swagger/bl
 * **token:** Token from header Authorization
 * **cb:** callback
 
-### Points of interest
+### Lines of interest
 
 #### x-security-scopes
 
