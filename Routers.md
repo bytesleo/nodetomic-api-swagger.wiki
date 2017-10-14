@@ -36,6 +36,7 @@ Create a file with .yaml extension in the <a href="https://github.com/kevoj/node
       - Bearer: []
     x-security-scopes:
       - admin
+      - other
     tags:
       - Hello
     summary: Get list Hello's
