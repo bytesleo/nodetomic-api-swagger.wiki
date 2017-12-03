@@ -33,5 +33,5 @@
 |   |   `-- ui
 |   `-- views
 |       `-- default
-`-- app.js -> /
+`-- app.js
 </pre> 
