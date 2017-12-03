@@ -30,8 +30,8 @@
 |   |-- redis-jwt
 |   |-- socket.io
 |   |-- swagger
-|   |   `-- ui
-|   `-- views
-|       `-- default
+|       `-- ui
+|-- views
+|   `-- default
 `-- app.js
 </pre> 
