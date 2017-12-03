@@ -10,4 +10,28 @@
 <p align="center">
 <b>API DOCS</b>
 </p>
-
+<pre> 
+/src/
+|-- api
+|   |-- swagger
+|   |-- controllers
+|   |-- models
+|   |-- sockets
+|-- assets
+|-- auth
+|   |-- swagger
+|   |-- controllers
+|   |-- passports
+|   |-- services
+|-- config
+|-- lib
+|   |-- express
+|   |-- mongoose
+|   |-- redis-jwt
+|   |-- socket.io
+|   |-- swagger
+|   |   `-- ui
+|   `-- views
+|       |-- default
+`-- app.js -> /
+</pre> 
