@@ -29,9 +29,7 @@
 |   |-- mongoose
 |   |-- redis-jwt
 |   |-- socket.io
-|   |-- swagger
-|       `-- ui
+|   `-- swagger
 |-- views
-|   `-- default
 `-- app.js
 </pre> 
