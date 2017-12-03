@@ -16,13 +16,13 @@
 |   |-- swagger
 |   |-- controllers
 |   |-- models
-|   |-- sockets
+|   `-- sockets
 |-- assets
 |-- auth
 |   |-- swagger
 |   |-- controllers
 |   |-- passports
-|   |-- services
+|   `-- services
 |-- config
 |-- lib
 |   |-- express
