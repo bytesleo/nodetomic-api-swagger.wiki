@@ -32,6 +32,6 @@
 |   |-- swagger
 |   |   `-- ui
 |   `-- views
-|       |-- default
+|       `-- default
 `-- app.js -> /
 </pre> 
